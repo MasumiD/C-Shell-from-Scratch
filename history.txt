@@ -1,0 +1,20 @@
+cd
+cd 
+exit
+history
+cd
+history
+cd test1
+cd test2
+cd ..
+cd -
+cd
+cd ..
+cd -
+cd test1
+cd ~
+history
+pwd
+history
+pwd
+echo
